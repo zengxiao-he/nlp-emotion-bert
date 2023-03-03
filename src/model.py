@@ -13,3 +13,5 @@ class BertClassifier(nn.Module):
         out = self.bert(input_ids=input_ids, attention_mask=attention_mask)
         pooled = out.last_hidden_state[:, 0]  # [CLS] token
         return self.classifier(pooled)
+
+# TODO: add dropout
